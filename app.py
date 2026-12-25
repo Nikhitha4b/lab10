@@ -1,1 +1,1 @@
-print("Vaanga")
+print("Vaanga vanakam mak")
